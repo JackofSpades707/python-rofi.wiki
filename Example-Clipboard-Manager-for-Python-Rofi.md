@@ -26,7 +26,7 @@ def build_options(num=500):
 def Main():
     r = Rofi()
     options = build_options()
-    prompt = r.select('>', options, message='test msg')
+    prompt = r.select('>', options, message='Select an item to copy to your clipboard')
     if prompt == (-1, -1):  # Exited rofi
         raise SystemExit
     print("Copying {}".format(options[prompt[0]]))
